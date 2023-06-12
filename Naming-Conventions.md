@@ -67,7 +67,7 @@ src
 │  ├─ router
 ```
  
-> Example libraries: Automapper, Swagger-typescript-api, typesafe-routes
+> Example libraries: automapper, swagger-typescript-api, typesafe-routes
 ## Providers
 Contains various provider components responsible for providing essential functionalities and data to other components of the application.
 
@@ -181,15 +181,18 @@ src
 ├─ features
 │  ├─ accounts
 │  │  ├─ index.tsx
-
+```
+```js
 export const AccountMain = () = {}
-
+```
+```
 src
 ├─ features
 │  ├─ accounts
 │  │  ├─ view
 │  │  │  ├─ index.tsx
-
+```
+```js
 export const AccountView = () = {}
 ```
 ## Types/Interfaces
@@ -200,20 +203,22 @@ Example:
 src
 ├─ types
 │  ├─ index.ts
-
+```
+```js
 export interface BreadCrumbLink {}
-
 export type GridDataState {}
 ```
+
 ## Variables and Constants
 Camel case naming convention is used for variables and constants
 
 Example:
-```
-let modelName = "contact"
 
-const defaultFilterOrder = "first name"
+```js
+let modelName = "contact"
+const defaultFilterOrder = "asc"
 ```
+
 ## Style files
 Component specific style files are grouped in the same directory as the component.
 
