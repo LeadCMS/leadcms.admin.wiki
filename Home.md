@@ -1,1 +1,1 @@
-Welcome to the onlinesales.admin wiki!
+Welcome to the leadcms.ai wiki!
